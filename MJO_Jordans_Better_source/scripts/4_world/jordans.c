@@ -1,0 +1,10 @@
+class MJO_Jordans_ColorBase extends Clothing_Base {};
+class MJO_Jordans_BlackWhite extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Blue extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Dark_Blue extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Green extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Gray extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Purple extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Red extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_Black_Red extends MJO_Jordans_ColorBase {};
+class MJO_Jordans_RedWhite extends MJO_Jordans_ColorBase {};
